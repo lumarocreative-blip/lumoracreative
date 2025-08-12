@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lumora Creative — Video Production Studio</title>
+  <meta name="description" content="Lumora Creative is a video production studio crafting cinematic commercials, branded content, music videos, and event films in the Greater Tampa Bay Area — and beyond." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Lumora Creative — Video Production Studio" />
+  <meta property="og:description" content="Cinematic commercials, branded content, music videos, and event films." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1200&auto=format&fit=crop" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%23FCD34D'/%3E%3Cstop offset='1' stop-color='%23F59E0B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='46' fill='%230f172a'/%3E%3Cpath d='M50 18l14 24H36L50 18zm0 64l-14-24h28L50 82z' fill='url(%23g)'/%3E%3C/svg%3E"/>
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--muted:#94a3b8;--text:#e5e7eb;--accent:#f59e0b;--accent-2:#fcd34d;--maxw:1200px;--radius:20px;--shadow:0 10px 30px rgba(0,0,0,.35)}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 80% -20%, rgba(245,158,11,.15), transparent 60%), radial-gradient(900px 500px at -10% 120%, rgba(252,211,77,.12), transparent 60%), var(--bg); color:var(--text); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block;border-radius:16px}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;background:rgba(15,23,42,.7);backdrop-filter:blur(10px);z-index:30;border-bottom:1px solid rgba(148,163,184,.15)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}
+    .brand-logo{width:34px;height:34px;border-radius:50%;background:conic-gradient(from 200deg, var(--accent), var(--accent-2), var(--accent)); display:grid;place-items:center;box-shadow:0 6px 18px rgba(245,158,11,.5)}
+    .brand-logo svg{filter:drop-shadow(0 4px 14px rgba(252,211,77,.55))}
+    nav ul{display:flex;gap:22px;list-style:none;padding:0;margin:0}
+    nav a{color:var(--text);opacity:.9}
+    nav a:hover{opacity:1}
+    .cta{background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#111827; padding:10px 16px; border-radius:999px; font-weight:700; box-shadow:0 10px 20px rgba(245,158,11,.25)}
+    .menu-btn{display:none}
+
+    .hero{display:grid;grid-template-columns: 1.2fr 1fr; gap:40px;align-items:center;padding:80px 0 40px}
+    .eyebrow{color:var(--accent-2); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:12px}
+    h1{font-family: "Playfair Display", serif; font-size:52px; line-height:1.02; margin:10px 0 16px}
+    .lead{font-size:18px;color:var(--muted)}
+    .reel{position:relative; border-radius:var(--radius); overflow:hidden; box-shadow: var(--shadow)}
+    .reel:after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.35))}
+    .reel video{width:100%; height:auto; display:block}
+    .stats{display:flex;gap:18px;margin-top:24px;flex-wrap:wrap}
+    .stat{background:rgba(255,255,255,.04); padding:14px 18px; border-radius:14px; border:1px solid rgba(148,163,184,.15)}
+    .stat b{font-size:20px}
+
+    section{padding:70px 0}
+    h2{font-family: "Playfair Display", serif; font-size:38px; margin:0 0 22px}
+    .grid{display:grid; gap:24px}
+
+    .services{grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))}
+    .card{background:rgba(255,255,255,.04); border:1px solid rgba(148,163,184,.15); padding:20px; border-radius:var(--radius); box-shadow: var(--shadow)}
+    .card h3{margin:0 0 8px}
+    .badge{display:inline-block; font-size:12px; padding:4px 10px; border-radius:999px; background:rgba(245,158,11,.15); color:var(--accent-2); border:1px solid rgba(245,158,11,.35)}
+
+    .portfolio{grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))}
+    .thumb{position:relative; overflow:hidden}
+    .thumb .overlay{position:absolute; inset:0; display:flex; align-items:flex-end; justify-content:space-between; padding:14px; background:linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.6)); opacity:0; transition:.25s}
+    .thumb:hover .overlay{opacity:1}
+    .pill{background:rgba(0,0,0,.45); color:#fff; padding:6px 10px; border-radius:999px; font-size:12px; border:1px solid rgba(255,255,255,.25)}
+    .caption{color:var(--muted); margin-top:6px}
+
+    .steps{grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))}
+    .step{position:relative; padding-left:46px}
+    .step:before{content:attr(data-step); position:absolute; left:0; top:0; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font-weight:800; color:#111827; background:linear-gradient(135deg, var(--accent), var(--accent-2))}
+
+    form{display:grid; gap:14px}
+    input, textarea, select{background:#0b1224; color:var(--text); border:1px solid rgba(148,163,184,.25); padding:12px 14px; border-radius:12px; font:inherit}
+    textarea{min-height:120px}
+    .submit{background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#111827; border:none; padding:14px 18px; border-radius:12px; font-weight:800; cursor:pointer}
+
+    footer{border-top:1px solid rgba(148,163,184,.15); padding:26px 0 60px; color:var(--muted)}
+
+    @media (max-width: 960px){.hero{grid-template-columns:1fr; padding-top:40px} h1{font-size:42px}}
+    @media (max-width: 760px){nav ul{display:none}.menu-btn{display:block; background:none; border:1px solid rgba(148,163,184,.25); color:var(--text); padding:8px 10px; border-radius:10px}.mobile-menu{display:none; position:fixed; inset:0; background:rgba(15,23,42,.95); padding:80px 24px; z-index:40}.mobile-menu.open{display:block}.mobile-menu a{display:block; font-size:22px; padding:14px 0; border-bottom:1px solid rgba(148,163,184,.15)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Lumora Creative home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l4.5 7.8H7.5L12 3zM12 21l-4.5-7.8h9L12 21z" fill="#111827"/></svg>
+        </span>
+        <span>Lumora Creative</span>
+      </a>
+      <nav>
+        <ul aria-label="Primary navigation">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="cta">Email for Booking</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <a href="#work" onclick="toggleMenu(false)">Work</a>
+      <a href="#services" onclick="toggleMenu(false)">Services</a>
+      <a href="#process" onclick="toggleMenu(false)">Process</a>
+      <a href="#about" onclick="toggleMenu(false)">About</a>
+      <a href="#contact" class="cta" style="display:inline-block;margin-top:18px" onclick="toggleMenu(false)">Email for Booking</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-label="Intro">
+      <div>
+        <div class="eyebrow">Video Production • Commercial • Music Video • Branded Content</div>
+        <h1>Stories that shine. <br/>Production that delivers.</h1>
+        <p class="lead">Cinematic content for brands, artists, and events — from concept and scripting to shoot, edit, color, and final delivery. Based in the Greater Tampa Bay Area, available worldwide.</p>
+        <div class="stats" aria-label="Quick stats">
+          <div class="stat"><b>150+</b><div>Videos delivered</div></div>
+          <div class="stat"><b>30M+</b><div>Combined views</div></div>
+          <div class="stat"><b>8+</b><div>Years producing</div></div>
+        </div>
+        <p style="margin-top:18px"><a class="cta" href="mailto:lumarocreative@gmail.com">Email for Booking</a></p>
+      </div>
+      <div class="reel" aria-label="Showreel">
+        <video src="https://cdn.coverr.co/videos/coverr-video-crew-8284/1080p.mp4" poster="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" autoplay muted loop playsinline></video>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected Work</h2>
+      <div class="grid portfolio">
+        <a class="thumb" href="https://youtu.be/bfyuErJBxh0" target="_blank" rel="noopener" aria-label="Watch BCI Pier Install project on YouTube">
+          <img src="https://img.youtube.com/vi/bfyuErJBxh0/hqdefault.jpg" alt="Showcase of BCI Integrated Solutions' installation at St. Pete Pier, including amps, speakers, and an alarm system"/>
+          <div class="overlay"><span>BCI Pier Install</span><span class="pill">Project Showcase</span></div>
+        </a>
+        <p class="caption">Highlighting BCI Integrated Solutions’ installation at St. Pete Pier, featuring electrical amps, speakers, and an alarm system for public spaces.</p>
+
+        <a class="thumb" href="https://youtu.be/-Iqt4soMuhM" target="_blank" rel="noopener" aria-label="Watch WesBridge community showcase on YouTube">
+          <img src="https://img.youtube.com/vi/-Iqt4soMuhM/hqdefault.jpg" alt="WesBridge community in Wesley Chapel — neighborhood highlight video"/>
+          <div class="overlay"><span>WesBridge Community</span><span class="pill">Community Spotlight</span></div>
+        </a>
+        <p class="caption">A visually engaging tour of the newly developed WesBridge neighborhood in Wesley Chapel, created with real estate partners to showcase its lifestyle.</p>
+
+        <a class="thumb" href="https://youtu.be/awwAQzP2Pt8" target="_blank" rel="noopener" aria-label="Watch Don Cesar feature on YouTube">
+          <img src="https://img.youtube.com/vi/awwAQzP2Pt8/hqdefault.jpg" alt="The Don Cesar hotel on St. Pete Beach, Florida — cinematic feature"/>
+          <div class="overlay"><span>Don Cesar</span><span class="pill">Hotel Feature</span></div>
+        </a>
+        <p class="caption">A cinematic feature of the iconic Don Cesar hotel on sunny St. Pete Beach, highlighting its historic charm and architecture.</p>
+
+        <a class="thumb" href="https://youtu.be/glX0UWsBy9c" target="_blank" rel="noopener" aria-label="Watch Grandma's Ravioli documentary on YouTube">
+          <img src="https://img.youtube.com/vi/glX0UWsBy9c/hqdefault.jpg" alt="Family ravioli recipe documentary — Grandma's Ravioli"/>
+          <div class="overlay"><span>Grandma's Ravioli</span><span class="pill">Short Documentary</span></div>
+        </a>
+        <p class="caption">A heartfelt documentary chronicling my grandmother’s ravioli recipe — proof I tell stories beyond short-form advertising.</p>
+
+        <a class="thumb" href="https://youtu.be/FISzROCSYBg" target="_blank" rel="noopener" aria-label="Watch Party Animal music video on YouTube">
+          <img src="https://img.youtube.com/vi/FISzROCSYBg/hqdefault.jpg" alt="Party Animal music video filmed in university studio — vibrant, dynamic visuals"/>
+          <div class="overlay"><span>Party Animal</span><span class="pill">Music Video</span></div>
+        </a>
+        <p class="caption">A bold, eye‑catching music video filmed in my university studio, showcasing dynamic, performance‑driven visuals.</p>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <div class="grid services">
+        <div class="card"><h3>Concept & Strategy</h3><p>Creative direction, scripting, storyboards, and production planning aligned to your goals.</p><span class="badge">Pre‑Production</span></div>
+        <div class="card"><h3>Production</h3><p>Cinematography, lighting, audio, drone, and studio/location management.</p><span class="badge">Shoot</span></div>
+        <div class="card"><h3>Post‑Production</h3><p>Editing, sound design, color grading, motion graphics, and finishing.</p><span class="badge">Edit • Color • Mix</span></div>
+        <div class="card"><h3>Social & Campaigns</h3><p>Cutdowns and content kits for TikTok, Instagram, YouTube, and CTV.</p><span class="badge">Performance</span></div>
+      </div>
+    </section>
+
+    <section id="process" aria-labelledby="process-title">
+      <h2 id="process-title">Our Process</h2>
+      <div class="grid steps">
+        <div class="card step" data-step="1"><h3>Discover</h3><p>We align on audience, message, success metrics, and budget to scope the project.</p></div>
+        <div class="card step" data-step="2"><h3>Design</h3><p>Scriptwriting, storyboards, casting, locations, and schedules—locked before shoot day.</p></div>
+        <div class="card step" data-step="3"><h3>Produce</h3><p>Cinematic visuals and clean production sound from a calm, experienced crew.</p></div>
+        <div class="card step" data-step="4"><h3>Polish</h3><p>Edit, color, mix, and motion graphics—with feedback rounds—until it shines.</p></div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <div class="grid" style="grid-template-columns: 1fr 1fr; align-items:start; gap:28px">
+        <div>
+          <p>Hi, I’m Joey Lachman, the founder and creative lead at Lumora Creative. I’m from St. Petersburg, Florida, and I graduated from the University of South Florida with a bachelor’s degree in Mass Communication focusing on Video Production. Through college, I worked full-time at the TradeWinds Resort, an experience that taught me time management and a professional mindset.</p>
+          <p>After completing my studies, I’ve put my skills to work by building and running my own business, Lumora Creative. My experience includes video editing, Photoshop, After Effects, and AP style writing, all of which I use to create high‑quality content for clients. I also completed a creative internship with Global Synthetic Ice, where I helped develop their website and produced multimedia content.</p>
+          <p>When I’m not behind the camera, you’ll find me scouting locations, refining edits, or collaborating with local creatives. Follow my latest work on Instagram <a href="https://instagram.com/lumaro.creative" target="_blank" rel="noopener">@lumaro.creative</a>.</p>
+
+          <h3 style="margin-top:40px">Bookings</h3>
+          <a href="mailto:lumarocreative@gmail.com" class="cta" style="display:inline-block; background:#facc15; color:#000; padding:12px 24px; border-radius:6px; font-weight:600; text-decoration:none;">Email for Booking</a>
+          <p style="margin-top:8px">Please include your project type, preferred date(s), location, and budget range.</p>
+        </div>
+        <aside class="card" style="background:rgba(255,255,255,.04); padding:20px; border-radius:12px; border:1px solid rgba(148,163,184,.15)">
+          <h3>Professional Background</h3>
+          <ul style="list-style:none; padding:0; margin:0">
+            <li><strong>Location:</strong> Greater Tampa Bay Area — Will Travel</li>
+            <li><strong>University of South Florida:</strong> B.A. in Mass Communication, Video Production Focus</li>
+            <li><strong>Experience:</strong> Broadcast production, video editing, creative direction</li>
+            <li><strong>Internship:</strong> Global Synthetic Ice — Website development & creative content</li>
+          </ul>
+          <h4 style="margin-top:16px">Core Skills</h4>
+          <div>
+            <h5>Technical</h5>
+            <ul style="list-style:none; padding:0; margin:0">
+              <li>🎬 Premiere Pro editing</li>
+              <li>🚁 Licensed drone operator (videography) <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/FAA_logo.svg/120px-FAA_logo.svg.png" alt="FAA Certification" style="height:16px; vertical-align:middle"></li>
+              <li>📷 DSLR cameras & equipment</li>
+              <li>🎥 LED wall & green screen for film/commercial</li>
+              <li>⚙️ Camera settings & rigging for quality capture</li>
+              <li>🖌️ Photoshop & After Effects</li>
+              <li>🎧 Audio editing</li>
+            </ul>
+            <h5>Creative</h5>
+            <ul style="list-style:none; padding:0; margin:0">
+              <li>📖 Storytelling across writing, video, and speaking</li>
+              <li>📰 Broadcast & AP style writing</li>
+              <li>🎤 Skilled, engaging interviewer</li>
+              <li>💬 Quote curation from interviews</li>
+              <li>✍️ Detailed, intriguing articles</li>
+              <li>🎙️ Passionate commentator</li>
+            </ul>
+            <h5>Professional</h5>
+            <ul style="list-style:none; padding:0; margin:0">
+              <li>⏱️ Deadline‑driven</li>
+              <li>🔍 Public‑records research</li>
+              <li>🤖 Responsible AI user</li>
+              <li>⚡ Adaptable problem‑solver</li>
+              <li>🤝 Excellent client service & rapport</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get a Quote</h2>
+      <p class="lead">Tell me a bit about your project and I’ll follow up with a tailored proposal.</p>
+      <div class="grid" style="grid-template-columns: 1fr 1fr; gap:24px">
+        <form id="quote-form" onsubmit="handleSubmit(event)">
+          <label><span>Name</span><input name="name" required autocomplete="name" /></label>
+          <label><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          <label><span>Company</span><input name="company" autocomplete="organization" /></label>
+          <label><span>Service</span>
+            <select name="service"><option>Commercial / Ad</option><option>Brand Film</option><option>Product Demo</option><option>Event Coverage</option><option>Music Video</option><option>Other</option></select>
+          </label>
+          <label><span>Budget (USD)</span>
+            <select name="budget"><option>$3–5k</option><option>$5–10k</option><option>$10–25k</option><option>$25k+</option></select>
+          </label>
+          <label><span>Project details</span><textarea name="details" placeholder="Timeline, goals, references…"></textarea></label>
+          <button class="submit" type="submit">Send Request</button>
+          <p id="form-status" role="status" style="margin:6px 0 0; color:var(--accent-2)"></p>
+        </form>
+        <div class="card">
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:lumarocreative@gmail.com">lumarocreative@gmail.com</a></p>
+          <p>Instagram: <a href="https://instagram.com/lumaro.creative" target="_blank" rel="noopener">@lumaro.creative</a></p>
+          <p>Based in: Greater Tampa Bay Area — Will Travel</p>
+          <hr style="border-color:rgba(148,163,184,.15); margin:16px 0">
+          <p><strong>Prefer email?</strong><br><a class="cta" href="mailto:lumarocreative@gmail.com">Email for Booking</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap">
+      <div>&copy; <span id="year"></span> Lumora Creative. All rights reserved.</div>
+      <div>Made with care • <a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    function toggleMenu(force){const open = force !== undefined ? force : !menu.classList.contains('open'); menu.classList.toggle('open', open); btn && btn.setAttribute('aria-expanded', String(open));}
+    btn && btn.addEventListener('click', () => toggleMenu());
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); console.log('Form submit', data); const status = document.getElementById('form-status'); status.textContent = 'Thanks! I\'ll be in touch within one business day.'; e.target.reset();}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Lumora Creative",
+    "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1200&auto=format&fit=crop",
+    "description": "Video production studio for commercials, branded content, music videos, and events.",
+    "url": "https://example.com",
+    "email": "lumarocreative@gmail.com",
+    "areaServed": "Greater Tampa Bay Area",
+    "sameAs": ["https://instagram.com/lumaro.creative"]
+  }
+  </script>
+</body>
+</html>
